@@ -1,6 +1,6 @@
 {
   "11054822662133404717": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stats": {
       "comments": 0,
       "followers": 13,
@@ -10,7 +10,7 @@
     }
   },
   "11054822662136045804": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stats": {
       "comments": 0,
       "followers": 6,
@@ -20,27 +20,27 @@
     }
   },
   "11054822662704234108": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stats": {
       "comments": 0,
       "followers": 11,
-      "reviewAvg": 3.0,
-      "reviewCount": 1,
-      "reviewPoints": 3
+      "reviewAvg": null,
+      "reviewCount": 0,
+      "reviewPoints": 0
     }
   },
   "11054822662753158532": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stats": {
-      "comments": 295,
-      "followers": 2235,
+      "comments": 298,
+      "followers": 2260,
       "reviewAvg": 2.8,
-      "reviewCount": 240,
-      "reviewPoints": 674
+      "reviewCount": 243,
+      "reviewPoints": 683
     }
   },
   "11054822662829188082": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stats": {
       "comments": 3,
       "followers": 8,
@@ -50,7 +50,7 @@
     }
   },
   "11054822662922790732": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stats": {
       "comments": 0,
       "followers": 7,
@@ -60,17 +60,17 @@
     }
   },
   "11054822662997355534": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stats": {
       "comments": 0,
-      "followers": 62,
+      "followers": 65,
       "reviewAvg": 2.5,
-      "reviewCount": 11,
-      "reviewPoints": 28
+      "reviewCount": 12,
+      "reviewPoints": 30
     }
   },
   "11054822663306412112": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stats": {
       "comments": 1,
       "followers": 17,
@@ -80,17 +80,17 @@
     }
   },
   "11054822664287570198": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stats": {
       "comments": 0,
-      "followers": 95,
+      "followers": 96,
       "reviewAvg": 2.3,
       "reviewCount": 9,
       "reviewPoints": 21
     }
   },
   "11054822664326849337": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stats": {
       "comments": 1,
       "followers": 14,
@@ -100,9 +100,9 @@
     }
   },
   "11054822666400756001": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stats": {
-      "comments": 0,
+      "comments": 1,
       "followers": 56,
       "reviewAvg": 3.0,
       "reviewCount": 6,
@@ -110,7 +110,7 @@
     }
   },
   "11054822666421597684": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stats": {
       "comments": 0,
       "followers": 5,
@@ -120,7 +120,7 @@
     }
   },
   "2912051607385465531": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stats": {
       "comments": 0,
       "followers": 15,
@@ -130,7 +130,7 @@
     }
   },
   "2912051607786406834": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stats": {
       "comments": 7,
       "followers": 12,
