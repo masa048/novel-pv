@@ -609,7 +609,7 @@
       "reviewCnt": 0,
       "weeklyPoint": 0
     },
-    "updated_at": "2026-12-02T04:58:43.774907+09:00"
+    "updated_at": "2026-12-02T05:58:36.261507+09:00"
   },
   "n0973mu": {
     "kasasagi": {
@@ -1110,7 +1110,7 @@
       "reviewCnt": 0,
       "weeklyPoint": 0
     },
-    "updated_at": "2026-12-02T04:58:12.316139+09:00"
+    "updated_at": "2026-12-02T05:58:07.818935+09:00"
   },
   "n2175mw": {
     "kasasagi": {
@@ -1527,7 +1527,7 @@
       "reviewCnt": 0,
       "weeklyPoint": 2
     },
-    "updated_at": "2026-12-02T04:57:47.932883+09:00"
+    "updated_at": "2026-12-02T05:57:45.141111+09:00"
   },
   "n2286mu": {
     "kasasagi": {
@@ -1539,7 +1539,7 @@
           3,
           2,
           2,
-          0,
+          3,
           0,
           0,
           0,
@@ -1588,7 +1588,7 @@
         ],
         "yesterdayDate": "12/01"
       },
-      "pc": 1050,
+      "pc": 1053,
       "periodStart": "2026-09-23",
       "sp": 1011,
       "unique": 7217,
@@ -1619,7 +1619,7 @@
         },
         {
           "d": "12/2",
-          "pv": 14
+          "pv": 17
         }
       ]
     },
@@ -2054,7 +2054,7 @@
       {
         "d": "12/2",
         "date": "2026-12-02",
-        "pv": 14
+        "pv": 17
       }
     ],
     "narou_extra": {
@@ -2068,7 +2068,7 @@
       "reviewCnt": 0,
       "weeklyPoint": 2
     },
-    "updated_at": "2026-12-02T04:58:06.532845+09:00"
+    "updated_at": "2026-12-02T05:58:02.375260+09:00"
   },
   "n2554mz": {
     "kasasagi": {
@@ -2328,17 +2328,17 @@
       }
     ],
     "narou_extra": {
-      "bookmarks": 47,
+      "bookmarks": 46,
       "episodes": 29,
       "firstup": "2026-11-07",
-      "globalPoint": 154,
+      "globalPoint": 152,
       "impressionCnt": 0,
       "ratingAvg": 10.0,
       "ratingCnt": 6,
       "reviewCnt": 0,
       "weeklyPoint": 36
     },
-    "updated_at": "2026-12-02T04:57:42.128707+09:00"
+    "updated_at": "2026-12-02T05:57:39.808430+09:00"
   },
   "n2852mz": {
     "kasasagi": {
@@ -2592,17 +2592,17 @@
       }
     ],
     "narou_extra": {
-      "bookmarks": 2,
+      "bookmarks": 3,
       "episodes": 28,
       "firstup": "2026-11-08",
-      "globalPoint": 4,
+      "globalPoint": 6,
       "impressionCnt": 0,
       "ratingAvg": null,
       "ratingCnt": 0,
       "reviewCnt": 0,
       "weeklyPoint": 4
     },
-    "updated_at": "2026-12-02T04:57:36.334148+09:00"
+    "updated_at": "2026-12-02T05:57:34.340376+09:00"
   },
   "n2953mw": {
     "kasasagi": {
@@ -3018,7 +3018,7 @@
       "reviewCnt": 0,
       "weeklyPoint": 2
     },
-    "updated_at": "2026-12-02T04:57:53.973226+09:00"
+    "updated_at": "2026-12-02T05:57:50.546545+09:00"
   },
   "n3926mr": {
     "kasasagi": {
@@ -3644,7 +3644,7 @@
       "reviewCnt": 0,
       "weeklyPoint": 10
     },
-    "updated_at": "2026-12-02T04:58:49.523903+09:00"
+    "updated_at": "2026-12-02T05:58:41.510868+09:00"
   },
   "n7267mu": {
     "kasasagi": {
@@ -3656,7 +3656,7 @@
           0,
           0,
           0,
-          0,
+          2,
           0,
           0,
           0,
@@ -3707,7 +3707,7 @@
       },
       "pc": 96,
       "periodStart": "2026-09-27",
-      "sp": 45,
+      "sp": 47,
       "unique": 1415,
       "week": [
         {
@@ -3736,7 +3736,7 @@
         },
         {
           "d": "12/2",
-          "pv": 0
+          "pv": 2
         }
       ]
     },
@@ -4101,7 +4101,7 @@
       {
         "d": "12/2",
         "date": "2026-12-02",
-        "pv": 0
+        "pv": 2
       }
     ],
     "narou_extra": {
@@ -4115,7 +4115,7 @@
       "reviewCnt": 0,
       "weeklyPoint": 0
     },
-    "updated_at": "2026-12-02T04:57:59.822443+09:00"
+    "updated_at": "2026-12-02T05:57:56.143635+09:00"
   },
   "n7303mt": {
     "kasasagi": {
@@ -4651,7 +4651,7 @@
       "reviewCnt": 0,
       "weeklyPoint": 4
     },
-    "updated_at": "2026-12-02T04:58:23.968805+09:00"
+    "updated_at": "2026-12-02T05:58:18.758016+09:00"
   },
   "n8135mt": {
     "kasasagi": {
@@ -4662,8 +4662,8 @@
           88,
           72,
           79,
-          15,
-          0,
+          22,
+          59,
           0,
           0,
           0,
@@ -4712,9 +4712,9 @@
         ],
         "yesterdayDate": "12/01"
       },
-      "pc": 3428,
+      "pc": 3429,
       "periodStart": "2026-09-20",
-      "sp": 6341,
+      "sp": 6406,
       "unique": 23324,
       "week": [
         {
@@ -4743,7 +4743,7 @@
         },
         {
           "d": "12/2",
-          "pv": 323
+          "pv": 389
         }
       ]
     },
@@ -5198,21 +5198,21 @@
       {
         "d": "12/2",
         "date": "2026-12-02",
-        "pv": 323
+        "pv": 389
       }
     ],
     "narou_extra": {
-      "bookmarks": 255,
+      "bookmarks": 254,
       "episodes": 80,
       "firstup": "2026-09-20",
-      "globalPoint": 1154,
+      "globalPoint": 1152,
       "impressionCnt": 6,
       "ratingAvg": 9.2,
       "ratingCnt": 70,
       "reviewCnt": 0,
       "weeklyPoint": 48
     },
-    "updated_at": "2026-12-02T04:57:30.367434+09:00"
+    "updated_at": "2026-12-02T05:57:28.690731+09:00"
   },
   "n8198ms": {
     "kasasagi": {
@@ -5223,8 +5223,8 @@
           6,
           10,
           4,
-          2,
-          0,
+          3,
+          5,
           0,
           0,
           0,
@@ -5273,9 +5273,9 @@
         ],
         "yesterdayDate": "12/01"
       },
-      "pc": 1026,
+      "pc": 1028,
       "periodStart": "2026-09-11",
-      "sp": 919,
+      "sp": 923,
       "unique": 3049,
       "week": [
         {
@@ -5304,7 +5304,7 @@
         },
         {
           "d": "12/2",
-          "pv": 33
+          "pv": 39
         }
       ]
     },
@@ -5810,21 +5810,21 @@
       {
         "d": "12/2",
         "date": "2026-12-02",
-        "pv": 33
+        "pv": 39
       }
     ],
     "narou_extra": {
-      "bookmarks": 18,
+      "bookmarks": 19,
       "episodes": 86,
       "firstup": "2026-09-11",
-      "globalPoint": 88,
+      "globalPoint": 96,
       "impressionCnt": 0,
-      "ratingAvg": 8.7,
-      "ratingCnt": 6,
+      "ratingAvg": 8.3,
+      "ratingCnt": 7,
       "reviewCnt": 0,
       "weeklyPoint": 34
     },
-    "updated_at": "2026-12-02T04:58:36.844391+09:00"
+    "updated_at": "2026-12-02T05:58:30.257670+09:00"
   },
   "n8256ms": {
     "kasasagi": {
@@ -6400,7 +6400,7 @@
       "reviewCnt": 0,
       "weeklyPoint": 0
     },
-    "updated_at": "2026-12-02T04:58:29.813194+09:00"
+    "updated_at": "2026-12-02T05:58:24.145263+09:00"
   },
   "n9355mt": {
     "kasasagi": {
@@ -6412,7 +6412,7 @@
           0,
           0,
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -6463,7 +6463,7 @@
       },
       "pc": 86,
       "periodStart": "2026-09-21",
-      "sp": 90,
+      "sp": 91,
       "unique": 2011,
       "week": [
         {
@@ -6492,7 +6492,7 @@
         },
         {
           "d": "12/2",
-          "pv": 2
+          "pv": 3
         }
       ]
     },
@@ -6912,7 +6912,7 @@
       {
         "d": "12/2",
         "date": "2026-12-02",
-        "pv": 2
+        "pv": 3
       }
     ],
     "narou_extra": {
@@ -6926,6 +6926,6 @@
       "reviewCnt": 0,
       "weeklyPoint": 0
     },
-    "updated_at": "2026-12-02T04:58:18.115374+09:00"
+    "updated_at": "2026-12-02T05:58:13.493090+09:00"
   }
 }
